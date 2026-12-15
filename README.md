@@ -86,3 +86,8 @@ You can access the my other awesome lists [here](https://cyberthreatdefence.com/
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](http://creativecommons.org/publicdomain/zero/1.0)
 
 [🔼 Back to top](#awesome-powershell-scripting-language-)
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — obfuscation/virtualization reference for the PowerShell language ecosystem ([Gallery module](https://www.powershellgallery.com/packages/PowerShellProObfuscator)).
+
